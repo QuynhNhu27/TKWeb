@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Frontend Developer</title>
+    <meta name="description" content="Portfolio cá nhân của một Frontend Developer đam mê sáng tạo giao diện và tối ưu trải nghiệm người dùng theo chuẩn SEO.">
+</head>
+<body>
+
+    <!-- Khối Header: Chứa phần mở đầu của trang web, thường bao gồm logo hoặc tiêu đề trang và thanh điều hướng. Khối này giúp định hình nhận diện thương hiệu và cung cấp lối đi chính cho người dùng. -->
+    <header>
+        <!-- Khối Nav: Định nghĩa khu vực chứa các liên kết điều hướng chính của trang web. Sử dụng thẻ nav giúp công cụ tìm kiếm và trình đọc màn hình dễ dàng xác định được menu chính của toàn trang. -->
+        <nav>
+            <div class="logo">DevPortfolio</div>
+            <ul>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Khối Main: Đại diện cho nội dung chính, cốt lõi của tài liệu HTML. Nội dung bên trong khối main phải là duy nhất, không lặp lại trên các trang khác (như sidebar, footer) và có giá trị cao nhất đối với SEO. -->
+    <main>
+        
+        <!-- Khối Section: Xác định một phần nội dung độc lập, mang một chủ đề cụ thể trong trang. Section này đóng vai trò là khu vực Hero/Giới thiệu đầu tiên thu hút sự chú ý của người xem. -->
+        <section id="about">
+            <h1>Xin chào, tôi là Quỳnh Như</h1>
+            <h2>Senior Frontend Developer & UI/UX Enthusiast</h2>
+            <p>Với hơn 5 năm kinh nghiệm trong việc xây dựng các ứng dụng web hiệu suất cao và đáp ứng (responsive). Tôi đam mê việc chuyển đổi các bản thiết kế phức tạp thành những trải nghiệm người dùng mượt mà, trực quan. Chuyên môn của tôi bao gồm HTML5 Semantic, CSS3, JavaScript (React, Vue) và tối ưu hóa chuẩn SEO để đạt thứ hạng cao nhất.</p>
+        </section>
+
+        <!-- Khối Section: Đóng vai trò là một phần riêng biệt trình bày danh sách các dự án tiêu biểu, giúp khách hàng hoặc nhà tuyển dụng đánh giá trực tiếp năng lực và kinh nghiệm thực tế. -->
+        <section id="projects">
+            <h2>Dự án Tiêu biểu</h2>
+            <div class="projects-container">
+                <article class="project-card">
+                    <h3>Hệ thống Quản lý Bán hàng E-commerce</h3>
+                    <p>Xây dựng giao diện người dùng tương tác cao cho một nền tảng thương mại điện tử lớn. Áp dụng kỹ thuật Lazy Loading và tối ưu hóa DOM giúp cải thiện tốc độ tải trang lên 40%.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Ứng dụng Quản lý Tài chính Cá nhân</h3>
+                    <p>Phát triển một ứng dụng PWA (Progressive Web App) với React, cho phép người dùng theo dõi thu chi hằng ngày một cách trực quan thông qua các biểu đồ động và hoạt động ngay cả khi offline.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Landing Page Tối ưu Chuyển đổi</h3>
+                    <p>Thiết kế và lập trình giao diện landing page cho chiến dịch marketing theo chuẩn HTML5 Semantic. Tích hợp các animation CSS tinh tế giúp tăng tỷ lệ chuyển đổi (CR) lên 15% mà không làm giảm hiệu năng.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Khối Section: Đóng vai trò là khu vực tương tác cuối phễu, cung cấp biểu mẫu và thông tin để người dùng, đối tác hoặc nhà tuyển dụng có thể liên lạc trực tiếp. -->
+        <section id="contact">
+            <h2>Liên Hệ Với Tôi</h2>
+            <p>Bạn có một ý tưởng dự án thú vị hay một cơ hội hợp tác đột phá? Đừng ngần ngại gửi lời nhắn cho tôi.</p>
+            
+            <form action="/submit-form" method="POST">
+                <div class="form-group">
+                    <label for="name">Họ và tên:</label>
+                    <input type="text" id="name" name="name" required placeholder="Ví dụ: Nguyễn Văn A">
+                </div>
+                <div class="form-group">
+                    <label for="email">Địa chỉ Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Ví dụ: email@domain.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Nội dung lời nhắn:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Hãy mô tả ngắn gọn về dự án hoặc yêu cầu của bạn..."></textarea>
+                </div>
+                <button type="submit">Gửi Tin Nhắn</button>
+            </form>
+
+            <div class="contact-info">
+                <p>Email: qnhu20789@gmail.com</p>
+                <p>Điện thoại: 0325869049</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Khối Footer: Đóng vai trò là phần chân trang của tài liệu. Nó thường chứa các thông tin bổ sung như bản quyền tác giả, các liên kết pháp lý (chính sách bảo mật) hoặc liên kết đến các trang mạng xã hội. -->
+    <footer>
+        <p>&copy; 2026 John Doe. Tất cả các quyền được bảo lưu.</p>
+        <div class="social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a> | 
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a> | 
+            <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+        </div>
+    </footer>
+
+</body>
+</html>
